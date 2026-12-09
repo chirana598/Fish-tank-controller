@@ -345,7 +345,7 @@ void saveSettings()
 // =====================================================================================
 //  6. SENSORS
 // =====================================================================================
-void IRAM_ATTR onLevelPulse() { levelPulses++; }
+void IRAM_ATTR onLevelPulse() { levelPulses; }
 
 bool levelUsable()
 {
